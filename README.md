@@ -50,8 +50,7 @@ A modern and clean **Flutter UI** app for interns to track fundraising activitie
 - Animated list items in `ListView.builder`
 - Mock data only (no backend required)
 - Reusable widget components
-- Responsive design using `MediaQuery`
-- Google Fonts + Lottie animations (optional)
+- Google Fonts + Lottie animations 
 
 ---
 
